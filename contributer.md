@@ -26,6 +26,13 @@ These amazing people have contributed code, fixes, or improvements to the projec
 | Contributor | Profile |
 | :---: | :--- |
 | ![gaur-avvv](https://github.com/gaur-avvv.png?size=40)       | [**gaur-avvv**](https://github.com/gaur-avvv)       | |
+| ![add-your-username-here](https://github.com/your-username.png?size=40) | [**username**](https://github.com/username) || 
+| ![add-your-username-here](https://github.com/your-username.png?size=40) | [**username**](https://github.com/username) || 
+| ![add-your-username-here](https://github.com/your-username.png?size=40) | [**username**](https://github.com/username) || 
+| ![add-your-username-here](https://github.com/your-username.png?size=40) | [**username**](https://github.com/username) || 
+| ![add-your-username-here](https://github.com/your-username.png?size=40) | [**username**](https://github.com/username) || 
+
+Before Editing This Copy And Paste So That Other Users Can Also Contribute
 
 ---
 
